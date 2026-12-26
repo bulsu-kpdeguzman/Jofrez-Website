@@ -1,0 +1,166 @@
+[
+  {
+    "name": "Main Dishes",
+    "slug": "main-dishes",
+    "serves": "2 to 3",
+    "items": [
+      "Papaitan",
+      "Pork Dinakdakan",
+      "Chicken Dinakdakan",
+      "Bangus Dinakdakan",
+      "Tokwa’t Baboy",
+      "Bagnet Humba",
+      "Sweet & Sour Fish Fillet",
+      "Sweet & Sour Pork",
+      "Sinigang na Liempo",
+      "Sinigang na Manok",
+      "Camaron Rebusado",
+      "Tempura",
+      "Chopsuey",
+      "Beef w/ Mushroom",
+      "Beef w/ Young Corn",
+      "Beef w/ Broccoli",
+      "Salpicao w/ Black Beans",
+      "Sinigang na Ulo ng Salmon",
+      "Sinigang na Salmon Belly",
+      "Sinigang na Hipon",
+      "Sinigang na Baka",
+      "Nilagang Baka",
+      "Beef Kare-Kare",
+      "Bulalo"
+    ]
+  },
+  {
+    "name": "Sizzling Meals with Rice",
+    "slug": "sizzling",
+    "items": [
+      "Sizzling Hotdog",
+      "Sizzling Pork Sisig",
+      "Sizzling Chicken Sisig",
+      "Sizzling Beef Sisig",
+      "Sizzling Burger Steak",
+      "Sizzling Beef Steak",
+      "Sizzling Beef",
+      "Sizzling Beef Caldereta",
+      "Sizzling Chicken",
+      "Sizzling Chicken Curry",
+      "Sizzling Pork",
+      "Sizzling Pusit",
+      "Sizzling Tofu",
+      "Sizzling Bicol Express",
+      "Sizzling Mushroom",
+      "Sizzling Beef Salpicao",
+      "Sizzling Chicken Delight",
+      "Sizzling Chicken Teriyaki"
+    ]
+  },
+  {
+    "name": "Silog Meals",
+    "slug": "silog",
+    "items": [
+      "Silog",
+      "Tuyo Silog",
+      "Chicken Neck Silog",
+      "Hotsilog",
+      "Embosilog",
+      "Spamsilog",
+      "Fish Fillet Silog",
+      "Chicksilog",
+      "Lechon Kawali Silog",
+      "Bangsilog",
+      "Tocilog",
+      "Tapsilog"
+    ]
+  },
+  {
+    "name": "Rice Meals",
+    "slug": "rice-meals",
+    "items": [
+      "Bagnet Pares",
+      "Chicken Fillet w/ Rice",
+      "Spicy Fish Fillet w/ Rice",
+      "Spicy Chicken Buffalo w/ Rice",
+      "Sweet & Sour Pork w/ Rice",
+      "Sweet & Sour Fish w/ Rice",
+      "Lechon Paksiw w/ Rice",
+      "Adobo Rice",
+      "Buttered Chicken w/ Rice",
+      "Beef Pares w/ Rice",
+      "Bagnet Kare-Kare w/ Rice",
+      "Fish Fillet w/ Chopsuey & Rice",
+      "Lechon Kawali w/ Chopsuey & Rice",
+      "Pork Tonkatsu"
+    ]
+  },
+  {
+    "name": "Chaofan",
+    "slug": "chaofan",
+    "items": [
+      "Chaofan Bowl",
+      "Chaofan w/ Siomai",
+      "Chaofan w/ Shanghai",
+      "Chaofan w/ Fish Fillet",
+      "Chaofan w/ Bagnet",
+      "Chaofan w/ Fried Chicken",
+      "Chaofan w/ Chicken Fillet",
+      "Chaofan Platter"
+    ]
+  },
+  {
+    "name": "Merienda Meals",
+    "slug": "merienda",
+    "items": [
+      "Plain Lugaw",
+      "Lugaw w/ Tokwa",
+      "Lugaw w/ Egg",
+      "Lugaw w/ Lumpia",
+      "Goto",
+      "Beef Mami"
+    ]
+  },
+  {
+    "name": "Short Order Meals",
+    "slug": "short-order",
+    "serves": "2 to 3",
+    "items": [
+      "Canton",
+      "Bihon",
+      "Canton-Bihon",
+      "Miki-Bihon",
+      "Chami",
+      "Lo-Bihon",
+      "Lomi",
+      "Lomi sa Mami",
+      "Pancit Palabok"
+    ]
+  },
+  {
+    "name": "Lauriat Meals",
+    "slug": "lauriat",
+    "items": [
+      "Sweet & Sour Fish or Pork Lauriat",
+      "Chopsuey Lauriat",
+      "Chicken w/ Fish Fillet Lauriat",
+      "Liempo w/ Fish Fillet Lauriat"
+    ]
+  },
+  {
+    "name": "Group Meals",
+    "slug": "group-meals",
+    "serves": "4 to 5",
+    "items": [
+      "Pork Binagoongan",
+      "Pakbet w/ Bagnet",
+      "Chicken Pastel w/ Egg",
+      "Beef Pochero",
+      "Beef Estofado",
+      "Buttered Chicken",
+      "Lechon Kawali"
+    ]
+  },
+  {
+    "name": "Rice",
+    "slug": "rice",
+    "items": ["Plain Rice", "Fried Rice"]
+  }
+]

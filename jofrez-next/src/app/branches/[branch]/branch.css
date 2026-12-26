@@ -1,0 +1,16 @@
+.location-page {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 5vw;
+  padding-block: 52px 68px;
+}
+.location-page h1 { margin-block: 10px 22px; }
+.location-page p:not(.eyebrow) { line-height: 1.55; color: var(--muted); }
+.location-page h2 { font-size: 1.6rem; margin-bottom: 10px; }
+.location-links { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-block: 26px; }
+.location-links .button { border-radius: 99px; }
+.location-links a:last-child, .other-branch { font-weight: 650; color: var(--leaf); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 800px) {
+  .location-page { grid-template-columns: 1fr; gap: 32px; padding-block: 32px 48px; }
+}

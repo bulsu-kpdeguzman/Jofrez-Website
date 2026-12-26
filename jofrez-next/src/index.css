@@ -1,0 +1,76 @@
+:root {
+  font-family: 'Inter Variable', Arial, sans-serif;
+  --bamboo: #9cc257;
+  --bamboo-light: #d7e8a8;
+  --bamboo-gradient: linear-gradient(105deg, var(--bamboo), var(--bamboo-light) 48%, var(--bamboo));
+  --leaf-light: #e7f2c7;
+  --leaf: #42651a;
+  --green: #263913;
+  --red: #c71617;
+  --red-dark: #940d10;
+  --cream: #fcfcf6;
+  --ink: #23291e;
+  --muted: #5e6556;
+  --line: #dfe6ce;
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, h4, p, ul { margin: 0; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; height: auto; object-fit: cover; }
+button, input, select { color: inherit; font: inherit; }
+button { border: 0; background: none; padding: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #16538a; outline-offset: 3px; }
+h1, h2 { color: var(--green); letter-spacing: -.045em; }
+h2 { font-size: clamp(2.25rem, 3.333vw, 3rem); line-height: 1.17; }
+
+.wrap {
+  width: min(87.78%, 1264px);
+  margin-inline: auto;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 13px 20px;
+  border-radius: 10px;
+  background: var(--red);
+  color: white;
+  font-weight: 700;
+  line-height: 22px;
+  transition: background .18s ease, transform .18s ease;
+}
+
+.button span { font-size: 1.0625rem; font-weight: 600; width: 17px; text-align: center; }
+.button:hover { background: var(--red-dark); transform: translateY(-2px); }
+.button:active { transform: none; }
+
+.eyebrow {
+  font-size: .75rem;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+@media (max-width: 740px) {
+  .wrap { width: min(100% - 48px, 540px); }
+}
+
+@media (max-width: 370px) {
+  .wrap { width: calc(100% - 32px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
